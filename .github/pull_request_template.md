@@ -35,6 +35,20 @@ Describe the impact on relevant environments, configuration, migration, or rollo
 
 Describe the executed checks and how a reviewer can verify the change.
 
+### Human review instructions
+
+Choose exactly one:
+
+- [ ] **No human review required.** Objective evidence that no subjective or contextual judgement remains:
+  - 
+- [ ] **Human review required.**
+  - Purpose:
+  - Reviewer role or perspective (when relevant):
+  - Review actions or scope:
+  - Expected outcome or evidence:
+
+Examples such as reviewing documentation or assumptions, local startup or tests, UI impact, and UX are prompts only; include them when relevant to this PR.
+
 ### Screenshots
 
 Add screenshots when a visible UI change requires review.
@@ -47,4 +61,4 @@ Add screenshots when a visible UI change requires review.
 - [ ] Affected environments were considered
 - [ ] Documentation was updated where required
 - [ ] Required local AI-assisted review was completed
-- [ ] Human review was requested when required by the repository or change
+- [ ] Human review instructions above are complete
