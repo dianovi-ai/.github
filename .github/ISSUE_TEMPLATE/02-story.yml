@@ -1,0 +1,24 @@
+name: Story
+description: User- or system-facing outcome and requirements; normally requires a parent Epic.
+type: story
+body:
+  - type: textarea
+    id: what_changes
+    attributes:
+      label: What changes for the user/system
+      description: Describe the desired value, requirements, and scope boundaries. Avoid implementation detail.
+      placeholder: Describe the value and what is in or out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: guided_screen_tutorial
+    attributes:
+      label: Guided-screen tutorial
+      description: If this changes a guided screen, state whether a tutorial must be created or updated. Otherwise write N/A.
+      placeholder: N/A, or describe the tutorial update.
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Testable criteria for the required outcome.
+      placeholder: "- [ ] Criterion 1\n- [ ] Criterion 2"

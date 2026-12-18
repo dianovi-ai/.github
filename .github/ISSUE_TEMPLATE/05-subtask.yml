@@ -1,0 +1,12 @@
+name: Subtask
+description: Small, non-standalone execution item; requires a parent issue.
+type: subtask
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Minimal description of the small unit of work.
+      placeholder: Describe the scope.
+    validations:
+      required: true

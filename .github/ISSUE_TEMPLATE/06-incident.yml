@@ -1,0 +1,52 @@
+name: Incident
+description: Production or operational incident affecting availability, security, or reliability.
+type: incident
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Incident Summary
+      description: Short description of the incident.
+      placeholder: Brief summary of what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Describe the impact on systems, users, or business operations.
+      placeholder: "- Affected service(s):\n- Environment:\n- User impact:\n- Duration:"
+    validations:
+      required: true
+  - type: textarea
+    id: detection
+    attributes:
+      label: Detection
+      description: How was the incident discovered?
+      placeholder: Monitoring alert, user report, or other source.
+  - type: textarea
+    id: timeline
+    attributes:
+      label: Timeline
+      description: Chronological sequence of key events.
+      placeholder: "Time — event"
+  - type: textarea
+    id: root_cause
+    attributes:
+      label: Root Cause
+      description: What ultimately caused the incident?
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Resolution
+      description: Actions taken to mitigate or resolve the incident.
+  - type: textarea
+    id: followup
+    attributes:
+      label: Follow-up Actions
+      description: Tasks created to prevent recurrence. Link related issues.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related Issues / Links
+      description: Related issues, pull requests, documentation, or support tickets.

@@ -1,0 +1,34 @@
+name: Spike
+description: Time-boxed discovery to reduce uncertainty before implementation; normally requires a parent Epic.
+type: spike
+body:
+  - type: textarea
+    id: discovery_question
+    attributes:
+      label: Discovery Question
+      description: What uncertainty must this spike resolve?
+      placeholder: State the question that blocks an informed implementation decision.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this question relevant now? Link existing issues, evidence, or constraints.
+      placeholder: Relevant context, links, and known constraints.
+  - type: textarea
+    id: expected_learning_or_decision
+    attributes:
+      label: Expected Learning or Decision
+      description: What evidence, recommendation, or decision should result?
+      placeholder: Describe the decision this work should enable.
+    validations:
+      required: true
+  - type: textarea
+    id: exit_criteria
+    attributes:
+      label: Exit Criteria
+      description: Define the evidence boundary and next action after the spike.
+      placeholder: "- [ ] Evidence gathered\n- [ ] Recommendation documented\n- [ ] Follow-up proposed, if warranted"
+    validations:
+      required: true

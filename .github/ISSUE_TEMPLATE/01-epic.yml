@@ -1,0 +1,36 @@
+name: Epic
+description: High-level initiative defining scope and success; anchor for Stories, Tasks, and Bugs.
+type: epic
+body:
+  - type: textarea
+    id: problem_outcome
+    attributes:
+      label: Problem / Outcome
+      description: What problem will be solved and what outcome do we want?
+      placeholder: Describe the problem and intended outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: in_scope
+    attributes:
+      label: In Scope
+      description: Bulleted list of intended outcomes and boundaries.
+      placeholder: "- Item 1\n- Item 2"
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of Scope
+      description: Bulleted list of intentionally excluded work.
+      placeholder: "- Item 1\n- Item 2"
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: High-level, initiative-level criteria.
+      placeholder: "- [ ] Criterion 1\n- [ ] Criterion 2"
+  - type: textarea
+    id: adr_required
+    attributes:
+      label: Architecture Decision Needed?
+      description: Link the planned decision record or state why none is needed.
+      placeholder: Link or N/A with reason.
