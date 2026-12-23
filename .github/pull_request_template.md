@@ -24,6 +24,7 @@ Describe the high-level changes proposed in this pull request.
 
 ### Additional Information
 
+- AI authorship (agent performed end-to-end implementation): Yes / No
 - [ ] Breaking changes introduced?
 - [ ] Dependencies added or updated?
 
